@@ -53,7 +53,7 @@
 
 ### 下载和使用（Windows 绿色版）
 
-1. 到 [Releases](https://github.com/alienbai1107-art/TYPINCAT/releases/latest) 下载 `TYPINCAT_portable_1.4.0.zip`。
+1. 到 [Releases](https://github.com/alienbai1107-art/TYPINCAT/releases/latest) 下载 `TYPINCAT_portable_1.4.1.zip`。
 2. 解压整个文件夹，双击 `TypingWithLove.exe`。不用安装，也不需要授权码。第一次打开时桌面上会自动出现「敲敲猫」图标，以后双击它就行。
 3. 右键小猫：调整外观 / 逗猫模式 / 隐藏 / 退出。
 
@@ -102,7 +102,7 @@ A little desktop cat that types along with you. Type, and it taps the same keys 
 
 ### Download (Windows, portable)
 
-1. Get `TYPINCAT_portable_1.4.0.zip` from [Releases](https://github.com/alienbai1107-art/TYPINCAT/releases/latest).
+1. Get `TYPINCAT_portable_1.4.1.zip` from [Releases](https://github.com/alienbai1107-art/TYPINCAT/releases/latest).
 2. Unzip the whole folder and run `TypingWithLove.exe`. No install, no license key. The first time, a "敲敲猫" shortcut is put on your desktop.
 3. Right-click the cat for Edit look / Mouse play / Hide / Quit.
 
